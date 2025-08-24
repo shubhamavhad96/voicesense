@@ -49,20 +49,26 @@ venv.bak/
 *.flac
 *.m4a
 
-# Large datasets
+# Large datasets and model files
 *.csv
 *.zip
 *.tar.gz
 *.h5
 *.pkl
 *.joblib
-
-# Model files (can be large)
-*.h5
-*.pkl
-*.joblib
 *.pth
 *.onnx
+*.pb
+*.tflite
+*.mlmodel
+
+# Generated plots and visualizations
+*.png
+*.jpg
+*.jpeg
+*.gif
+*.svg
+*.pdf
 
 # Logs
 *.log
@@ -74,13 +80,23 @@ logs/
 temp/
 tmp/
 
-# Kaggle
+# Kaggle and API keys
 .kaggle/
+kaggle.json
+*.kaggle
+api_keys.txt
+secrets.json
 
-# Environment variables
+# Environment variables and secrets
 .env
 .env.local
 .env.*.local
+.env.production
+.env.staging
+secrets/
+secrets.yaml
+secrets.yml
+config/secrets.json
 
 # Coverage reports
 htmlcov/
