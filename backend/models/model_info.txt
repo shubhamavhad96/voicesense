@@ -1,0 +1,6 @@
+VoiceSense Emotion Recognition Model
+========================================
+Model Type: Random Forest
+Training Date: 2025-08-20 15:38:02
+Classes: angry, calm, disgust, fearful, happy, neutral, sad, surprised
+Feature Dimensions: 6960
